@@ -76,6 +76,12 @@ No. Pasporto runs entirely on your WordPress server. You link to your own passpo
 2. The passport fields in the General tab of the product data box.
 3. The settings screen under WooCommerce > Product Passport (DPP): display on or off, and tab or product summary placement.
 
+== Privacy ==
+
+Pasporto stores its settings and the passport data you enter for each product in your WordPress database; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/pasporto/privacy/](https://plogins.com/pasporto/privacy/)
+
 == Changelog ==
 
 = 1.1.3 =
