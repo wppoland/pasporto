@@ -4,7 +4,7 @@ Tags: woocommerce, digital product passport, dpp, espr, circularity
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -83,6 +83,9 @@ Pasporto stores its settings and the passport data you enter for each product in
 Full details: [plogins.com/pasporto/privacy/](https://plogins.com/pasporto/privacy/)
 
 == Changelog ==
+
+= 1.1.4 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.1.3 =
 * The "Open the product passport" link wraps inside the section in the narrow summary column instead of running past its border.
